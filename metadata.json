@@ -1,0 +1,5 @@
+{
+  "name": "EduMaster Studio - Hệ sinh thái Sư phạm Kiến tạo",
+  "description": "Ứng dụng hỗ trợ giáo viên toàn diện: Thiết kế đề kiểm tra, Soạn KHBD, Thiết kế bài trình chiếu, Tạo câu hỏi trắc nghiệm, Tạo mã TikZ để vẽ hình, Tạo ảnh minh họa, Kịch bản và Prompt video bài giảng, chuyển văn bản thành giọng nói, Convert File, Tạo Podcast, Tóm tắt tài liệu, Dịch thuật và chuẩn hoá Word",
+  "requestFramePermissions": []
+}
